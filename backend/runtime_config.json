@@ -1,0 +1,32 @@
+{
+  "model": {
+    "config_path": "configs/config.yaml",
+    "checkpoint_filename": "checkpoint.pth",
+    "device": "auto"
+  },
+  "mqtt": {
+    "broker_ip": "127.0.0.1",
+    "port": 1883,
+    "topic_sub": "sensor/bearing/vibration",
+    "client_id": "Bearing_Edge_AI_Backend",
+    "keepalive": 60
+  },
+  "stream": {
+    "time_steps": 1024,
+    "sample_rate": 12000,
+    "global_min": -8,
+    "global_max": 8,
+    "consume_mode": "non_overlap",
+    "stride": 512
+  },
+  "diagnosis": {
+    "result_mode": "raw",
+    "lock_after_windows": 3,
+    "confidence_threshold": 0.0
+  },
+  "visualization": {
+    "enable_tsne": true,
+    "tsne_max_points": 160,
+    "tsne_min_points": 5
+  }
+}
